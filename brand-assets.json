@@ -1,0 +1,16 @@
+{
+  "brand": "Atlántico Autocentros",
+  "primaryColor": "#e22630",
+  "assets": {
+    "logoPrimary": "/images/brand/atlantico-logo-primary.png",
+    "logoWhite": "/images/brand/atlantico-logo-white.png",
+    "logoMark": "/images/brand/atlantico-logo-mark.png",
+    "favicon": "/favicon.ico",
+    "appleTouchIcon": "/apple-touch-icon.png"
+  },
+  "dimensions": {
+    "logoPrimary": { "width": 246, "height": 75 },
+    "logoWhite": { "width": 246, "height": 75 },
+    "logoMark": { "width": 183, "height": 75 }
+  }
+}
